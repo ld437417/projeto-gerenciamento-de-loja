@@ -1,0 +1,1 @@
+# projeto-gerenciamento-de-loja
